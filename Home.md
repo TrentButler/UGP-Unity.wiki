@@ -1,1 +1,1 @@
-Welcome to the UGP-Unity wiki!
+Welcome to the project C.O.R.E wiki!
